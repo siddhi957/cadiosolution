@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CADIO Solutions LLP | Premium CAD, CAE, PLM & Additive Manufacturing Solutions</title>
+    <!-- Meta SEO Tags -->
+    <meta name="description" content="CADIO Solutions LLP Mumbai is a premium engineering solutions provider specializing in professional CAD/CAM design, high-fidelity FEA/CFD simulation, Siemens NX and PLM customization, Additive Manufacturing, and corporate training. Led by Raj R. Sharma.">
+    <meta name="keywords" content="CADIO, CADIO Solutions, CAD, CAM, CAE, PLM, FEA, CFD, Siemens NX, Solid Edge, Ansys, 3D Engineering, NX Technosys, Additive Manufacturing, Raj R. Sharma, Mumbai engineering, simulation Pune">
+    <meta name="author" content="CADIO Solutions LLP">
+    <!-- OpenGraph Social Metadata -->
+    <meta property="og:title" content="CADIO Solutions LLP | Engineering Design & Simulation Excellence">
+    <meta property="og:description" content="Discover premium digital engineering solutions. Interactive stress and CFD simulations, Siemens NX PLM customization, and corporate engineering training.">
+    <meta property="og:type" content="website">
+
+    <!-- Google Fonts for Elite Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Vector Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- STICKY GLASSMORPHIC HEADER -->
+    <header class="sticky-nav">
+        <div class="nav-container">
+            <!-- Brand Shutter Logo & Title -->
+            <a href="#home" class="nav-brand" id="brand-logo-btn">
+                <div class="logo-wrapper">
+                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <!-- Blade with intentional angular gap -->
+                            <path id="blade" d="M60 10 A50 50 0 0 1 90 28 L70 50 A25 25 0 0 0 60 35 Z"/>
+                        </defs>
+                        <!-- 8 blades -->
+                        <use href="#blade" fill="#1f1b6d" transform="rotate(0 60 60)" />
+                        <use href="#blade" fill="#3f4aa1" transform="rotate(45 60 60)" />
+                        <use href="#blade" fill="#1f1b6d" transform="rotate(90 60 60)" />
+                        <use href="#blade" fill="#3f4aa1" transform="rotate(135 60 60)" />
+                        <use href="#blade" fill="#1f1b6d" transform="rotate(180 60 60)" />
+                        <use href="#blade" fill="#3f4aa1" transform="rotate(225 60 60)" />
+                        <use href="#blade" fill="#1f1b6d" transform="rotate(270 60 60)" />
+                        <use href="#blade" fill="#3f4aa1" transform="rotate(315 60 60)" />
+
+                        <!-- Center ring -->
+                        <circle cx="60" cy="60" r="22" fill="#1f1b6d" stroke="white" stroke-width="4"/>
+                        <circle cx="60" cy="60" r="18" fill="#1f1b6d"/>
+
+                        <!-- Text -->
+                        <text x="60" y="65" font-size="18" font-family="Arial" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                    </svg>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-name">CADIO</span>
+                    <span class="brand-tagline">Solutions LLP</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-menu" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#technologies" class="nav-link">Technologies</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <!-- Action Controls -->
+            <div class="nav-actions">
+                <!-- Dark/Light Theme Toggle Switch -->
+                <button class="theme-toggle" id="theme-switcher" title="Toggle Theme Preference" aria-label="Toggle light and dark theme mode">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon" style="display: none;"></i>
+                </button>
+
+                <!-- Quick Contact Consultation CTA -->
+                <a href="#contact" class="btn btn-primary nav-cta-btn">Consult Raj</a>
+
+                <!-- Mobile Navigation Menu Toggle Burger -->
+                <button class="burger-menu" id="mobile-menu-toggle" aria-label="Toggle navigation drawer">
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                    <div class="burger-line"></div>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MOBILE NAVIGATION DRAWER OVERLAY -->
+    <div class="mobile-drawer" id="mobile-nav-drawer">
+        <div class="drawer-header">
+            <span class="drawer-title">Navigation Menu</span>
+            <button class="drawer-close" id="mobile-menu-close">&times;</button>
+        </div>
+        <div class="drawer-body">
+            <a href="#home" class="drawer-link">Home</a>
+            <a href="#services" class="drawer-link">Services</a>
+            <a href="#technologies" class="drawer-link">Technologies</a>
+            <a href="#contact" class="drawer-link">Contact Us</a>
+            <div class="drawer-card-box">
+                <span class="drawer-card-label">Direct Technical Support</span>
+                <span class="drawer-card-name">Raj R. Sharma</span>
+                <a href="tel:+917666090953" class="drawer-card-detail"><i class="fa-solid fa-phone"></i> +91 7666 090 953</a>
+                <a href="mailto:rs@cadio.in" class="drawer-card-detail"><i class="fa-solid fa-envelope"></i> rs@cadio.in</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN BODY SECTIONS CANVAS -->
+    <main>
+
+        <!-- 1. HERO BANNER SECTION -->
+        <section id="home" class="hero-section">
+            <div class="hero-bg-overlay">
+                <!-- Abstract rotating digital mesh elements -->
+                <div class="abstract-grid-node" id="wireframe-glow-node-1"></div>
+                <div class="abstract-grid-node" id="wireframe-glow-node-2"></div>
+            </div>
+
+            <div class="container hero-container">
+                <div class="hero-text-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-bolt"></i> Next-Gen CAD/CAM/CAE Engineering
+                    </div>
+                    <h1>Digitalizing Engineering, <span class="highlight-gradient">Simulating Excellence</span></h1>
+                    <p class="hero-paragraph">
+                        CADIO Solutions LLP is Mumbai's premier technology enterprise delivering state-of-the-art CAD modeling, complex FEA & CFD multi-physics simulations, customized PLM system integrations, and expert corporate coaching. We transform engineering constraints
+                        into absolute digital advantages.
+                    </p>
+                    <div class="hero-actions-row">
+                        <a href="#services" class="btn btn-primary btn-large">
+                            <span>Explore Our Expertise</span>
+                            <i class="fa-solid fa-gears"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary btn-large">
+                            <span>Connect with Us</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <!-- Trust badging (Surpassing static competitors) -->
+                    <div class="hero-trust-badges">
+                        <div class="trust-item"><i class="fa-solid fa-shield-halved"></i> <span>Premium Accuracy</span></div>
+                        <div class="trust-item"><i class="fa-solid fa-microchip"></i> <span>Siemens Partner Level Support</span></div>
+                        <div class="trust-item"><i class="fa-solid fa-users-gear"></i> <span>Industrial Scalability</span></div>
+                    </div>
+                </div>
+
+                <!-- Dynamic Shutter Graphic Frame -->
+                <div class="hero-graphic-content">
+                    <div class="turbine-graphic-wrapper">
+                        <div class="interactive-turbine-ring" id="hero-turbine-spinner">
+                            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                                <g class="rotating-blades">
+                                    <use href="#blade" fill="#1f1b6d" transform="rotate(0 60 60)" />
+                                    <use href="#blade" fill="#3f4aa1" transform="rotate(45 60 60)" />
+                                    <use href="#blade" fill="#1f1b6d" transform="rotate(90 60 60)" />
+                                    <use href="#blade" fill="#3f4aa1" transform="rotate(135 60 60)" />
+                                    <use href="#blade" fill="#1f1b6d" transform="rotate(180 60 60)" />
+                                    <use href="#blade" fill="#3f4aa1" transform="rotate(225 60 60)" />
+                                    <use href="#blade" fill="#1f1b6d" transform="rotate(270 60 60)" />
+                                    <use href="#blade" fill="#3f4aa1" transform="rotate(315 60 60)" />
+                                </g>
+                                <circle cx="60" cy="60" r="22" fill="#1f1b6d" stroke="white" stroke-width="4"/>
+                                <circle cx="60" cy="60" r="18" fill="#1f1b6d"/>
+                                <text x="60" y="65" font-size="18" font-family="Arial" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                            </svg>
+                        </div>
+                        <div class="telemetry-box box-1">
+                            <span class="telemetry-label">CAE Mesh Resolution</span>
+                            <span class="telemetry-val">100% Convergence</span>
+                        </div>
+                        <div class="telemetry-box box-2">
+                            <span class="telemetry-label">Analysis Speed</span>
+                            <span class="telemetry-val">Parallelized GPU Accel</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. CORE SERVICES SECTION -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Comprehensive Offerings</span>
+                    <h2>Premium Technical Service Matrix</h2>
+                    <p class="section-description">
+                        CADIO Solutions LLP is uniquely positioned to address the complete lifecycle of product development, simulation verification, software customized integration, and manufacturing scaling.
+                    </p>
+                </div>
+
+                <!-- High fidelity 5-column services layout with sleek responsive grid cards -->
+                <div class="services-grid">
+                    <!-- Service Card: CAD/CAM Design -->
+                    <div class="service-card" data-service="cad">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-bezier-curve"></i>
+                        </div>
+                        <h3>CAD/CAM Systems</h3>
+                        <p class="card-text">
+                            Parametric modeling, solid/surface creation, and assembly planning. We specialize in advanced customization frameworks for Siemens NX and Solid Edge to accelerate product design times.
+                        </p>
+                        <ul class="card-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Standard & complex modeling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Siemens NX automation</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Modular tooling designs</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card: CAE Simulation (FEA & CFD) -->
+                    <div class="service-card active" data-service="cae">
+                        <div class="card-badge">Popular</div>
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3>CAE Multi-Physics</h3>
+                        <p class="card-text">
+                            Rigorous structural FEA (Finite Element Analysis) and fluid mechanics CFD (Computational Fluid Dynamics). Eliminate structural weaknesses and thermal bottlenecks prior to prototyping.
+                        </p>
+                        <ul class="card-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> High-Stress Thermal Modeling</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Fluid Dynamics & Turbulence</li>
+                            <li><i class="fa-solid fa-circle-check"></i> NVH & Durability Predictions</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card: PLM Integration -->
+                    <div class="service-card" data-service="plm">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-diagram-project"></i>
+                        </div>
+                        <h3>PLM Customization</h3>
+                        <p class="card-text">
+                            End-to-end Product Lifecycle Management. Seamless integration of product tracking, design version controls, bills of materials, and enterprise manufacturing integrations.
+                        </p>
+                        <ul class="card-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Lifecycle database migrations</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Teamcenter integrations</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Custom API plugin scripts</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card: Additive Manufacturing -->
+                    <div class="service-card" data-service="additive">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h3>Additive Prototyping</h3>
+                        <p class="card-text">
+                            Advanced metal and polymer 3D printing execution plans. Design for Additive Manufacturing (DfAM) structures, weight reduction topologies, and structural lattice optimizations.
+                        </p>
+                        <ul class="card-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Topology optimization weight</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Metal 3D print file prep</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Cellular grid layouts</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service Card: Corporate Training -->
+                    <div class="service-card" data-service="training">
+                        <div class="card-icon-wrapper">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <h3>Enterprise Coaching</h3>
+                        <p class="card-text">
+                            Comprehensive, customized, syllabus-driven corporate training. Elevate your design team's speed, capabilities, and precision on Siemens NX, Ansys, and advanced simulation processes.
+                        </p>
+                        <ul class="card-features-list">
+                            <li><i class="fa-solid fa-circle-check"></i> Personalized corporate course</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Advanced mesh training</li>
+                            <li><i class="fa-solid fa-circle-check"></i> Certification preparation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEW TECHNOLOGY PARTNERS & SOLUTIONS GRID (Static Clean View) -->
+        <section id="technologies" class="technologies-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Core Partnerships</span>
+                    <h2>Authorized Engineering Technologies Hub</h2>
+                    <p class="section-description">
+                        CADIO Solutions LLP is Mumbai's premier provider utilizing industrial-grade software suites from world-leading engineering enterprises. Inspect our authorized technology stack below.
+                    </p>
+                </div>
+
+                <div class="tech-grid">
+                    <!-- Card 1: Siemens Solid Edge -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">Siemens Digital Industries</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+                        </div>
+                        <h3>Solid Edge 3D CAD</h3>
+                        <p class="tech-card-desc">
+                            Synchronous direct modeling simplicity combined with high-performance parametric assembly control. Ideal for complex sheet metal design, large weldments, and quick drawings. Synchronous Technology enables CAD revisions up to 10x faster.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Siemens Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 2: Siemens NX CAD/CAM/CAE -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">Siemens Digital Industries</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+                        </div>
+                        <h3>Siemens NX Suite</h3>
+                        <p class="tech-card-desc">
+                            Elite, high-performance CAD modeling, advanced CNC toolpath programming, and multi-disciplinary CAE solvers. Standard enterprise software for aerospace, automotive design, heavy machinery, and high-precision mold/die styling.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Siemens Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 3: Siemens Teamcenter PLM -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">Siemens Digital Industries</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+                        </div>
+                        <h3>Teamcenter PLM</h3>
+                        <p class="tech-card-desc">
+                            Centralized product data manager connecting teams, synchronizing Bills of Material (BOM), vaulting secure CAD files, and automating engineering change orders (ECO). Accelerates revision releases across the enterprise.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Siemens Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 4: Ansys Multi-Physics Simulation -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">Ansys Elite Simulation</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-network-wired"></i></div>
+                        </div>
+                        <h3>Ansys Simulation</h3>
+                        <p class="tech-card-desc">
+                            High-fidelity mechanical finite element analyses (FEA), multi-body kinematics, thermal stress mapping, and aerodynamic CFD fluid streamlines calculations. Predict structural durability and eliminate hotspots before prototyping.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://www.ansys.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Ansys Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 5: Hexagon Metrology -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">Hexagon Manufacturing</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-circle-nodes"></i></div>
+                        </div>
+                        <h3>Hexagon Metrology</h3>
+                        <p class="tech-card-desc">
+                            Precision coordinate checking, CMM script automation, 3D laser scanner pipelines, and dimensional checks correlation. Verifies that physical components match exact digital CAD engineering designs.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://hexagon.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Hexagon Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Card 6: Additive DfAM Optimization -->
+                    <div class="tech-card">
+                        <div class="tech-card-header">
+                            <span class="tech-card-brand">CADIO Solutions LLP</span>
+                            <div class="tech-card-icon"><i class="fa-solid fa-cubes"></i></div>
+                        </div>
+                        <h3>Additive DfAM</h3>
+                        <p class="tech-card-desc">
+                            Design for Additive Manufacturing including weight reduction topology, custom cellular grid layouts, and advanced preparation for high-precision metal 3D printers. Optimizes structures for reduced wear and weight.
+                        </p>
+                        <div class="tech-card-actions">
+                            <a href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+                                <span>Visit Partner Portal</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. CONTACT US & DIGITAL BUSINESS CARD -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mumbai Corporate Office</span>
+                    <h2>Raj R. Sharma</h2>
+                    <p class="section-description">
+                        Technical Evangelist & Authorized Systems Consultant. Contact us directly through the official business card portal below for technical integrations and engineering support.
+                    </p>
+                </div>
+
+                <div class="business-card-centered-container">
+                    <div class="card-glow-wrapper">
+                        <!-- Digital Business Card Frame -->
+                        <div class="business-card-body" id="raj-digital-card">
+                            <div class="card-brand-row">
+                                <div class="card-logo-mini">
+                                    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                                        <use href="#blade" fill="#1f1b6d" transform="rotate(0 60 60)" />
+                                        <use href="#blade" fill="#3f4aa1" transform="rotate(45 60 60)" />
+                                        <use href="#blade" fill="#1f1b6d" transform="rotate(90 60 60)" />
+                                        <use href="#blade" fill="#3f4aa1" transform="rotate(135 60 60)" />
+                                        <use href="#blade" fill="#1f1b6d" transform="rotate(180 60 60)" />
+                                        <use href="#blade" fill="#3f4aa1" transform="rotate(225 60 60)" />
+                                        <use href="#blade" fill="#1f1b6d" transform="rotate(270 60 60)" />
+                                        <use href="#blade" fill="#3f4aa1" transform="rotate(315 60 60)" />
+                                        <circle cx="60" cy="60" r="22" fill="#1f1b6d" stroke="white" stroke-width="4"/>
+                                        <circle cx="60" cy="60" r="18" fill="#1f1b6d"/>
+                                        <text x="60" y="65" font-size="18" font-family="Arial" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                                    </svg>
+                                </div>
+                                <div class="card-brand-name">
+                                    <span>CADIO</span>
+                                    <span class="card-brand-sub">Solutions LLP</span>
+                                </div>
+                            </div>
+
+                            <div class="card-divider-wave">
+                                <!-- Beautiful fine line wave replication of card graphic -->
+                                <svg viewBox="0 0 400 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M0,30 Q50,0 100,30 T200,30 T300,30 T400,30" stroke="rgba(40, 58, 140, 0.12)" stroke-width="1.5" />
+                                    <path d="M0,45 Q50,15 100,45 T200,45 T300,45 T400,45" stroke="rgba(56, 82, 193, 0.08)" stroke-width="1" />
+                                </svg>
+                            </div>
+
+                            <div class="card-profile-section">
+                                <h3 class="card-profile-name">Raj R. Sharma</h3>
+                                <span class="card-profile-title">Technical Evangelist</span>
+                            </div>
+
+                            <div class="card-details-section">
+                                <a href="tel:+917666090953" class="card-contact-row" id="card-trigger-phone">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <span>+91 7666 090 953</span>
+                                </a>
+                                <div class="card-contact-row">
+                                    <i class="fa-solid fa-house-chimney"></i>
+                                    <span>CADIO Solutions LLP - Mumbai</span>
+                                </div>
+                                <a href="mailto:rs@cadio.in" class="card-contact-row" id="card-trigger-email">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span>rs@cadio.in</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- One-tap card quick-save actions bar -->
+                        <div class="card-actions-bar">
+                            <button class="btn btn-secondary btn-small" id="card-vcard-btn">
+                                <i class="fa-solid fa-file-arrow-down"></i>
+                                <span>Download Contact</span>
+                            </button>
+                            <button class="btn btn-secondary btn-small" id="card-share-btn">
+                                <i class="fa-solid fa-share-nodes"></i>
+                                <span>Copy Card Link</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CORPORATE FOOTER -->
+    <footer>
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <!-- Branding column -->
+                <div class="footer-col branding-col">
+                    <div class="footer-logo-row">
+                        <div class="footer-logo-wrapper">
+                            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+                                <use href="#blade" fill="#1f1b6d" transform="rotate(0 60 60)" />
+                                <use href="#blade" fill="#3f4aa1" transform="rotate(45 60 60)" />
+                                <use href="#blade" fill="#1f1b6d" transform="rotate(90 60 60)" />
+                                <use href="#blade" fill="#3f4aa1" transform="rotate(135 60 60)" />
+                                <use href="#blade" fill="#1f1b6d" transform="rotate(180 60 60)" />
+                                <use href="#blade" fill="#3f4aa1" transform="rotate(225 60 60)" />
+                                <use href="#blade" fill="#1f1b6d" transform="rotate(270 60 60)" />
+                                <use href="#blade" fill="#3f4aa1" transform="rotate(315 60 60)" />
+                                <circle cx="60" cy="60" r="22" fill="#1f1b6d" stroke="white" stroke-width="4"/>
+                                <circle cx="60" cy="60" r="18" fill="#1f1b6d"/>
+                                <text x="60" y="65" font-size="18" font-family="Arial" font-weight="bold" fill="white" text-anchor="middle">C</text>
+                            </svg>
+                        </div>
+                        <div class="footer-brand-text">
+                            <h3>CADIO</h3>
+                            <span>Solutions LLP</span>
+                        </div>
+                    </div>
+                    <p class="footer-about">
+                        Pioneering next-generation mechanical digital engineering ecosystems. We deliver robust physical mathematical assurance via FEA stresses and CFD streamlines modeling.
+                    </p>
+                </div>
+
+                <!-- Services Quick Links -->
+                <div class="footer-col Links-col">
+                    <h4>Our Core Competencies</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> CAD/CAM Systems modeling</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Structural FEA Stress Meshes</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Aerodynamic CFD Streamlines</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Siemens PLM Customization</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Additive Manufacturing DfAM</a></li>
+                        <li><a href="#services"><i class="fa-solid fa-chevron-right"></i> Corporate Engineering Training</a></li>
+                    </ul>
+                </div>
+
+                <!-- Competitors comparison tag -->
+                <div class="footer-col links-col">
+                    <h4>Why Choose CADIO?</h4>
+                    <ul class="footer-bullet-points">
+                        <li><i class="fa-solid fa-circle-check"></i> Dynamic 3D model simulations</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Custom API plugin scripts</li>
+                        <li><i class="fa-solid fa-circle-check"></i> 24/7 technical hotline access</li>
+                        <li><i class="fa-solid fa-circle-check"></i> Absolute CAD mesh convergence</li>
+                    </ul>
+                </div>
+
+                <!-- Corporate Info Column -->
+                <div class="footer-col address-col">
+                    <h4>Technical Access Center</h4>
+                    <p class="footer-contact-row"><i class="fa-solid fa-user-tie"></i> <strong>Raj R. Sharma</strong></p>
+                    <p class="footer-contact-row"><i class="fa-solid fa-phone"></i> +91 7666 090 953</p>
+                    <p class="footer-contact-row"><i class="fa-solid fa-envelope"></i> rs@cadio.in</p>
+                    <p class="footer-contact-row"><i class="fa-solid fa-location-dot"></i> Mumbai Headquarters Office, India</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <span class="copyright-txt">&copy; 2026 CADIO Solutions LLP. All rights reserved. Registered in Mumbai, India.</span>
+                <div class="footer-legal-links">
+                    <a href="#">Privacy Framework</a>
+                    <span>|</span>
+                    <a href="#">Operational Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- TOAST POPUP NOTIFICATION CENTER -->
+    <div class="toast-wrapper" id="corporate-toast-drawer"></div>
+
+    <!-- Main Dynamic Core Script -->
+    <script src="app.js"></script>
+</body>
+
+</html>
